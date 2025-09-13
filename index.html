@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WDG-6G Scale Model Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 class="title">🚂 WDG-6G Scale Model</h1>
+    <p class="subtitle">Choose your scale • Add to cart • Checkout</p>
+  </header>
+
+  <main>
+    <!-- Product Showcase -->
+    <section class="locomotive-card">
+      <div class="image-container">
+        <img src="img/wdg6g_main.jpg" alt="WDG-6G Locomotive Scale Model" class="loco-img">
+        <div class="glow"></div>
+      </div>
+      <div class="details">
+        <h2>Model: WDG-6G</h2>
+        <p><strong>Type:</strong> Premium Handcrafted Diesel-Electric Freight Locomotive Model</p>
+        <p><strong>Scales Available:</strong> HO (1:87), G (1:22.5), N (1:160)</p>
+        <p class="highlight">Each scale model is painted with precision, fitted with decals, and finished with realistic detailing for collectors & railfans.</p>
+
+        <form id="orderForm">
+          <label for="scale">Choose Scale:</label>
+          <select id="scale" required>
+            <option value="HO">HO Scale (₹15,750)</option>
+            <option value="G">G Scale (₹28,500)</option>
+            <option value="N">N Scale (₹9,500)</option>
+          </select>
+
+          <label for="quantity">Quantity:</label>
+          <input type="number" id="quantity" min="1" value="1" required>
+
+          <button type="submit">🛒 Add to Cart</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery">
+      <h2>📸 WDG-6G Model Gallery</h2>
+      <div class="gallery-container">
+        <img src="img/gallery1.jpg" alt="WDG6G view 1">
+        <img src="img/gallery2.jpg" alt="WDG6G view 2">
+        <img src="img/gallery3.jpg" alt="WDG6G view 3">
+        <img src="img/gallery4.jpg" alt="WDG6G view 4">
+        <img src="img/gallery5.jpg" alt="WDG6G view 5">
+      </div>
+    </section>
+
+    <!-- Checkout -->
+    <section id="checkout" class="checkout hidden">
+      <h2>🧾 Checkout</h2>
+      <div class="checkout-details">
+        <p id="checkout-item"></p>
+        <p id="checkout-total"></p>
+      </div>
+      <button id="confirmOrder">✅ Confirm Order</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by Summit’s Hobbyshop</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
